@@ -1,7 +1,7 @@
 // Central config for API requests
 
 // Point the frontend to our new Render Cloud Backend!
-const API_BASE_URL = 'https://expirysmart.onrender.com/api'; 
+const API_BASE_URL = 'http://localhost:8080/api'; 
 
 export const api = {
   get: async (endpoint) => {
